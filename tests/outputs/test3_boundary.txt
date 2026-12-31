@@ -1,0 +1,5 @@
+Component 1: ACCEPTED
+Component 2: ACCEPTED
+Component 3: REJECTED
+Component 4: REJECTED
+Acceptance Rate: 50.00%
