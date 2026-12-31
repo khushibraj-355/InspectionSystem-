@@ -2,20 +2,28 @@ MANUFACTURING PRODUCT INSPECTION SYSTEM
 B25CS35 | Group G17 | Problem 05 | III Semester A
 Eden Flavia R and Khushi B
 
-RUN (JDK 11 or newer, from this folder)
-                   macOS / Linux      Windows
-Type your input    sh run.sh          run.bat
-Three test cases   sh run.sh test     run.bat test
+A simple Java project that checks the dimensions of manufactured components and determines whether they should be accepted or rejected.
 
-EXAMPLE INPUT
-50 2
-5
-49 51 53 48 47
+## Features
+\- Accepts expected dimension and tolerance.
+\- Stores actual measurements using an array.
+\- Classifies components as ACCEPTED or REJECTED.
+\- Uses an inclusive tolerance range.
+\- Calculates the acceptance percentage.
+\- Implements a custom InvalidMeasurementException.
 
-FILES
-src/app          Main: reads input and prints results
-src/service      Inspector: checks input and classifies each component
-src/model        InspectionStatus: ACCEPTED and REJECTED
-src/exception    InvalidMeasurementException
-tests/           Three test inputs and their outputs
-report/          Project report (PDF and Word)
+## Technologies Used
+\- Java
+\- Object-Oriented Programming
+\- Arrays
+\- Exception Handling
+\- Java Packages
+
+## Project Structure
+\- app – Main class
+\- service – Inspection logic
+\- model – Inspection status
+\- exception – Custom exception
+
+
+

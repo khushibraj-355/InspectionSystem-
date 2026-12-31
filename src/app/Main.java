@@ -1,6 +1,5 @@
 package app;
 
-import java.util.InputMismatchException;
 import java.util.Scanner;
 
 import exception.InvalidMeasurementException;
@@ -15,10 +14,16 @@ public class Main {
 
         try {
             // Read expected dimension and tolerance
+            System.out.println("Enter expected dimension:");
             double expected = sc.nextDouble();
+
+            System.out.println("Enter tolerance:");
             double tolerance = sc.nextDouble();
 
+            inspector.validateDimensions(expected, tolerance);
+
             // Read number of components
+            System.out.println("Enter number of components:");
             int n = sc.nextInt();
 
             inspector.validateCount(n);
@@ -26,12 +31,12 @@ public class Main {
             // Store actual measurements in an array
             double[] measurements = new double[n];
 
+            System.out.println("Enter measurements of " + n + " components:");
+
             for (int i = 0; i < n; i++) {
                 measurements[i] = sc.nextDouble();
             }
 
-            // Check the values after reading all the input
-            inspector.validateDimensions(expected, tolerance);
             inspector.validateMeasurements(measurements);
 
             // Inspect each component
@@ -57,10 +62,6 @@ public class Main {
         } catch (InvalidMeasurementException e) {
 
             System.out.println("InvalidMeasurementException: " + e.getMessage());
-
-        } catch (InputMismatchException e) {
-
-            System.out.println("InvalidMeasurementException: Input must be numbers.");
 
         }
 
